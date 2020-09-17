@@ -2,4 +2,4 @@ Welcome to the merkourisa.github.io wiki!
 
 https://stackoverflow.com/questions/28249255/how-do-i-configure-github-to-use-non-supported-jekyll-site-plugins/28252200#28252200
 
-https://stackoverflow.com/questions/15217357/deploying-jekyll-to-github-pages
+Deploying: https://stackoverflow.com/questions/15217357/deploying-jekyll-to-github-pages
