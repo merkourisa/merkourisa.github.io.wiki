@@ -7,3 +7,5 @@ Deploying: https://stackoverflow.com/questions/15217357/deploying-jekyll-to-gith
 bundle update: https://www.chadduffey.com/2021/03/Jekyll-Poop.html
 
 https://blog.christianposta.com/theme-setup/
+
+https://mmistakes.github.io/minimal-mistakes/docs/quick-start-guide/
