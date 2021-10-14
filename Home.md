@@ -9,3 +9,8 @@ bundle update: https://www.chadduffey.com/2021/03/Jekyll-Poop.html
 https://blog.christianposta.com/theme-setup/
 
 https://mmistakes.github.io/minimal-mistakes/docs/quick-start-guide/
+
+using a token:
+git remote remove origin
+git remote add origin https://[TOKEN]@github.com/[USER]/[REPO]
+git push
